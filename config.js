@@ -72,13 +72,13 @@ window.WEDDING_CONFIG = {
 
   // Dress Code (Tambahan Elegan)
   dressCode: {
-    title: "Nuansa Busana",
-    description: "Kami menyarankan busana formal atau semi-formal dengan palet warna hangat yang selaras dengan suasana acara.",
+    title: "Dress Code: Putih",
+    description: "Kami menyarankan busana formal atau semi-formal bernuansa putih agar selaras dengan suasana acara.",
     swatches: [
-      { name: "Ivory Cream", hex: "#F7EFE6" },
-      { name: "Blush Pink", hex: "#F2C6D0" },
-      { name: "Dusty Rose", hex: "#C26D86" },
-      { name: "Champagne Gold", hex: "#C89B5E" }
+      { name: "Pure White", hex: "#FFFFFF" },
+      { name: "Ivory White", hex: "#FAF8F4" },
+      { name: "Off White", hex: "#F2EFEA" },
+      { name: "Cream Linen", hex: "#EAD8C6" }
     ]
   },
 
